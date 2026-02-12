@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castle Siege - Training Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Decorative background elements -->
+        <div class="bg-castle-left"></div>
+        <div class="bg-castle-right"></div>
+        <div class="bg-particles"></div>
+        
+        <div class="game-container">
+            <!-- Header Section -->
+            <header class="game-header">
+                <div class="title-container">
+                    <h1>🏰 Castle Siege</h1>
+                    <p class="subtitle" id="page-subtitle">Home Loan Training Challenge</p>
+                </div>
+            </header>
+
+            <!-- ========== HOME SCREEN ========== -->
+            <div id="home-screen">
+                <div class="home-intro">
+                    <p class="home-description">Answer questions to earn siege shots and breach the castle gate! Choose your training topic below.</p>
+                </div>
+
+                <!-- Instructions Banner -->
+                <div class="instructions-banner">
+                    <div class="instruction-item">
+                        <span class="icon">🎯</span>
+                        <span>Answer questions to earn siege shots</span>
+                    </div>
+                    <div class="instruction-item">
+                        <span class="icon">🔥</span>
+                        <span>3 correct in a row = Power-up hint!</span>
+                    </div>
+                    <div class="instruction-item">
+                        <span class="icon">⚔️</span>
+                        <span>Find the hidden 3x3 gate to win</span>
+                    </div>
+                </div>
+
+                <!-- Points Total -->
+                <div class="points-total-display">
+                    <span class="points-icon">⭐</span>
+                    <span class="points-label">Current Points Total:</span>
+                    <span class="points-value" id="points-total">0</span>
+                </div>
+
+                <h2 class="topic-heading">Select Difficulty</h2>
+
+                <div class="difficulty-grid">
+                    <button class="difficulty-card active" data-difficulty="easy" onclick="selectDifficulty('easy')">
+                        <span class="difficulty-icon">🟢</span>
+                        <span class="difficulty-name">Easy</span>
+                        <span class="difficulty-detail">10 × 10</span>
+                    </button>
+                    <button class="difficulty-card" data-difficulty="medium" onclick="selectDifficulty('medium')">
+                        <span class="difficulty-icon">🟡</span>
+                        <span class="difficulty-name">Medium</span>
+                        <span class="difficulty-detail">13 × 13</span>
+                    </button>
+                    <button class="difficulty-card" data-difficulty="hard" onclick="selectDifficulty('hard')">
+                        <span class="difficulty-icon">🟠</span>
+                        <span class="difficulty-name">Hard</span>
+                        <span class="difficulty-detail">16 × 16</span>
+                    </button>
+                    <button class="difficulty-card" data-difficulty="impossible" onclick="selectDifficulty('impossible')">
+                        <span class="difficulty-icon">🔴</span>
+                        <span class="difficulty-name">Impossible</span>
+                        <span class="difficulty-detail">20 × 20</span>
+                    </button>
+                </div>
+
+                <h2 class="topic-heading">Choose Your Battle</h2>
+
+                <div class="topic-grid">
+                    <div class="topic-card" onclick="selectTopic('marketing')">
+                        <div class="topic-icon">📢</div>
+                        <div class="topic-info">
+                            <h3 class="topic-name">Marketing</h3>
+                            <p class="topic-desc">Lead generation, campaigns, digital strategy & metrics</p>
+                        </div>
+                        <div class="topic-count" id="count-marketing"></div>
+                    </div>
+
+                    <div class="topic-card" onclick="selectTopic('product')">
+                        <div class="topic-icon">📋</div>
+                        <div class="topic-info">
+                            <h3 class="topic-name">Product Knowledge</h3>
+                            <p class="topic-desc">Loan types, rates, terms, insurance & pricing</p>
+                        </div>
+                        <div class="topic-count" id="count-product"></div>
+                    </div>
+
+                    <div class="topic-card" onclick="selectTopic('bank')">
+                        <div class="topic-icon">🏦</div>
+                        <div class="topic-info">
+                            <h3 class="topic-name">The Bank</h3>
+                            <p class="topic-desc">Underwriting, compliance, documentation & escrow</p>
+                        </div>
+                        <div class="topic-count" id="count-bank"></div>
+                    </div>
+
+                    <div class="topic-card" onclick="selectTopic('events')">
+                        <div class="topic-icon">📰</div>
+                        <div class="topic-info">
+                            <h3 class="topic-name">Current Events</h3>
+                            <p class="topic-desc">Market trends, interest rates, credit & appraisals</p>
+                        </div>
+                        <div class="topic-count" id="count-events"></div>
+                    </div>
+
+                    <div class="topic-card topic-card-random" onclick="selectTopic('random')">
+                        <div class="topic-icon">🎲</div>
+                        <div class="topic-info">
+                            <h3 class="topic-name">Random</h3>
+                            <p class="topic-desc">A mix of questions from all four topics</p>
+                        </div>
+                        <div class="topic-count" id="count-random"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== GAME SCREEN ========== -->
+            <div id="game-screen" class="hidden">
+                <!-- Topic indicator bar -->
+                <div class="topic-bar">
+                    <button class="back-btn" onclick="showHomeScreen()">&#x2190; Topics</button>
+                    <span class="current-topic-label" id="current-topic-label"></span>
+                </div>
+
+                <!-- Stats Dashboard -->
+                <div class="stats-dashboard">
+                    <div class="stat-card">
+                        <div class="stat-icon">✓</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="correct-count">0</div>
+                            <div class="stat-label">Correct</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card highlight">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="shot-count">0</div>
+                            <div class="stat-label">Shots Ready</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card streak-card">
+                        <div class="stat-icon">🔥</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="streak-count">0</div>
+                            <div class="stat-label">Streak</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🛡️</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="destroyed-count">0/9</div>
+                            <div class="stat-label">Breached</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notifications -->
+                <div id="power-up-container"></div>
+                <div id="hint-container"></div>
+
+                <!-- Castle Gate Grid -->
+                <div class="castle-section">
+                    <!-- Left Tower -->
+                    <div class="castle-tower tower-left">
+                        <div class="tower-cap"></div>
+                        <div class="tower-body">
+                            <div class="tower-shield-decor">
+                                <div class="tower-shield"></div>
+                                <div class="tower-sword tower-sword-left"></div>
+                                <div class="tower-sword tower-sword-right"></div>
+                            </div>
+                            <div class="tower-lantern">
+                                <div class="lantern-body"></div>
+                                <div class="lantern-glow"></div>
+                            </div>
+                        </div>
+                        <div class="tower-base"></div>
+                    </div>
+
+                    <!-- Central Gate Area -->
+                    <div class="castle-center">
+                        <!-- Pediment with Heraldry -->
+                        <div class="pediment">
+                            <div class="pediment-stone"></div>
+                            <div class="heraldry">
+                                <div class="banner-ribbon">
+                                    <div class="banner-left"></div>
+                                    <div class="banner-center">
+                                        <div class="shield-emblem">
+                                            <div class="emblem-icon">&#x1F981;</div>
+                                        </div>
+                                    </div>
+                                    <div class="banner-right"></div>
+                                </div>
+                                <div class="crossed-swords">
+                                    <div class="sword sword-left"></div>
+                                    <div class="sword sword-right"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Wall Above Gate -->
+                        <div class="wall-section wall-top">
+                            <div class="crenellation-row"></div>
+                        </div>
+
+                        <!-- The Gate Frame -->
+                        <div class="castle-frame">
+                            <div class="frame-decoration top">
+                                <div class="rivet-row"></div>
+                            </div>
+
+                            <div class="gate-container">
+                                <!-- Left Torch Sconce -->
+                                <div class="torch-sconce torch-left">
+                                    <div class="sconce-arm"></div>
+                                    <div class="sconce-bracket"></div>
+                                    <div class="torch-flame">
+                                        <div class="flame flame-1"></div>
+                                        <div class="flame flame-2"></div>
+                                        <div class="flame flame-3"></div>
+                                    </div>
+                                    <div class="torch-glow"></div>
+                                </div>
+
+                                <!-- Left Rivet Column -->
+                                <div class="rivet-col rivet-col-left"></div>
+
+                                <!-- The Grid -->
+                                <div class="castle-grid" id="castle-grid"></div>
+
+                                <!-- Right Rivet Column -->
+                                <div class="rivet-col rivet-col-right"></div>
+
+                                <!-- Right Torch Sconce -->
+                                <div class="torch-sconce torch-right">
+                                    <div class="sconce-arm"></div>
+                                    <div class="sconce-bracket"></div>
+                                    <div class="torch-flame">
+                                        <div class="flame flame-1"></div>
+                                        <div class="flame flame-2"></div>
+                                        <div class="flame flame-3"></div>
+                                    </div>
+                                    <div class="torch-glow"></div>
+                                </div>
+                            </div>
+
+                            <div class="frame-decoration bottom">
+                                <div class="rivet-row"></div>
+                            </div>
+                        </div>
+
+                        <!-- Stone Path Below Gate -->
+                        <div class="wall-section wall-bottom"></div>
+                    </div>
+
+                    <!-- Right Tower -->
+                    <div class="castle-tower tower-right">
+                        <div class="tower-cap"></div>
+                        <div class="tower-body">
+                            <div class="tower-shield-decor">
+                                <div class="tower-shield"></div>
+                                <div class="tower-sword tower-sword-left"></div>
+                                <div class="tower-sword tower-sword-right"></div>
+                            </div>
+                            <div class="tower-lantern">
+                                <div class="lantern-body"></div>
+                                <div class="lantern-glow"></div>
+                            </div>
+                        </div>
+                        <div class="tower-base"></div>
+                    </div>
+                </div>
+
+                <!-- Question Card -->
+                <div class="question-section">
+                    <div class="question-card" id="question-card">
+                        <div class="question-header">
+                            <span class="question-number" id="question-number">Question #1</span>
+                            <span class="question-category" id="question-category">Home Loans</span>
+                        </div>
+                        <div class="question-text" id="question-text"></div>
+                        <div class="answers-grid" id="answers"></div>
+                        <div id="feedback"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Victory Modal -->
+    <div class="modal-overlay hidden" id="victory-modal">
+        <div class="modal-content victory-content">
+            <div class="victory-header">
+                <div class="victory-icon">👑</div>
+                <h2>Castle Breached!</h2>
+                <p class="victory-subtitle">You've conquered the gate!</p>
+            </div>
+            
+            <div class="victory-stats">
+                <div class="victory-stat victory-stat-points">
+                    <span class="victory-stat-label">Points Earned</span>
+                    <span class="victory-stat-value" id="final-points">+0</span>
+                </div>
+                <div class="victory-stat">
+                    <span class="victory-stat-label">Total Questions</span>
+                    <span class="victory-stat-value" id="final-questions">0</span>
+                </div>
+                <div class="victory-stat">
+                    <span class="victory-stat-label">Accuracy</span>
+                    <span class="victory-stat-value" id="final-accuracy">0%</span>
+                </div>
+                <div class="victory-stat">
+                    <span class="victory-stat-label">Best Streak</span>
+                    <span class="victory-stat-value" id="final-streak">0</span>
+                </div>
+            </div>
+            
+            <div class="victory-buttons">
+                <button class="btn-primary" onclick="replayTopic()">
+                    <span>🔄 Play Again</span>
+                </button>
+                <button class="btn-secondary" onclick="restartGame()">
+                    <span>⚔️ Choose New Topic</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

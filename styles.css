@@ -1,0 +1,1969 @@
+/* ==========================================
+   CSS VARIABLES - Medieval Stone Castle Theme
+   ========================================== */
+:root {
+    /* Stone Colors */
+    --stone-lightest: #d4c8b0;
+    --stone-light: #c4b69c;
+    --stone-main: #a89880;
+    --stone-mid: #9a8a72;
+    --stone-dark: #7a6e5d;
+    --stone-darkest: #5a4e40;
+    --stone-mortar: #6b5f4f;
+    --stone-shadow: #4a4038;
+
+    /* Iron / Metal Colors */
+    --iron-dark: #2a2520;
+    --iron-main: #3d3630;
+    --iron-highlight: #5a504a;
+    --iron-edge: #1a1512;
+    --iron-shine: #6a605a;
+
+    /* Gold / Rivet Colors */
+    --gold-bright: #d4a843;
+    --gold-main: #b8922e;
+    --gold-dark: #8a6d1f;
+    --gold-highlight: #f0d060;
+    --gold-shadow: #6a5010;
+
+    /* Warm Ambient Lighting */
+    --ambient-glow: rgba(255, 180, 60, 0.15);
+    --torch-orange: #ff8800;
+    --torch-yellow: #ffcc00;
+    --torch-white: #fff4e0;
+    --flame-red: #ff4400;
+
+    /* Heraldry */
+    --heraldry-red: #8b1a1a;
+    --heraldry-red-light: #b22222;
+    --banner-blue: #1a3a6b;
+    --banner-gold: #c4a035;
+
+    /* Courtyard */
+    --courtyard-stone: #9a8a70;
+    --courtyard-path: #b8a890;
+    --courtyard-light: #c8b8a0;
+
+    /* UI Colors */
+    --primary-dark: #2c3e50;
+    --primary-light: #34495e;
+    --accent-orange: #d4860a;
+    --accent-gold: #c4a035;
+    --success-green: #27ae60;
+    --error-red: #c0392b;
+    --card-bg: #f5ead0;
+    --card-shadow: rgba(0, 0, 0, 0.15);
+
+    /* Page */
+    --bg-dark: #1a1510;
+    --bg-mid: #2a2318;
+    --parchment-light: #f5ead0;
+    --parchment-main: #ede0c4;
+    --parchment-dark: #d8cab0;
+
+    /* Spacing */
+    --spacing-xs: 5px;
+    --spacing-sm: 10px;
+    --spacing-md: 15px;
+    --spacing-lg: 20px;
+    --spacing-xl: 30px;
+
+    /* Border Radius */
+    --radius-sm: 3px;
+    --radius-md: 6px;
+    --radius-lg: 10px;
+    --radius-xl: 14px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+/* ==========================================
+   RESET & BASE STYLES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, 'Times New Roman', serif;
+    background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-mid) 40%, var(--bg-dark) 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--spacing-lg);
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* ==========================================
+   BACKGROUND DECORATIONS
+   ========================================== */
+.bg-castle-left,
+.bg-castle-right {
+    position: fixed;
+    width: 300px;
+    height: 100vh;
+    opacity: 0.04;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        repeating-linear-gradient(
+            180deg,
+            transparent 0px, transparent 28px,
+            rgba(139, 115, 85, 0.5) 28px, rgba(139, 115, 85, 0.5) 30px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px, transparent 48px,
+            rgba(139, 115, 85, 0.5) 48px, rgba(139, 115, 85, 0.5) 50px
+        ),
+        linear-gradient(180deg, var(--stone-dark) 0%, var(--stone-shadow) 100%);
+}
+
+.bg-castle-left {
+    left: 0;
+    top: 0;
+}
+
+.bg-castle-right {
+    right: 0;
+    top: 0;
+}
+
+/* ==========================================
+   GAME CONTAINER - Parchment Style
+   ========================================== */
+.game-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    position: relative;
+    z-index: 1;
+}
+
+.game-container {
+    background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-main) 50%, var(--parchment-dark) 100%);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    border: 3px solid var(--stone-mid);
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(0, 0, 0, 0.3),
+        inset 0 0 40px rgba(139, 115, 85, 0.08);
+    animation: slideIn 0.6s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   HEADER
+   ========================================== */
+.game-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.title-container h1 {
+    font-size: 2.5em;
+    color: var(--stone-shadow);
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.3), 2px 2px 4px rgba(0, 0, 0, 0.15);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: var(--stone-dark);
+    font-size: 1.1em;
+    font-weight: 500;
+    font-style: italic;
+}
+
+/* ==========================================
+   INSTRUCTIONS BANNER
+   ========================================== */
+.instructions-banner {
+    display: flex;
+    justify-content: space-around;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-md);
+    background: linear-gradient(135deg, #f5ead0 0%, #ede0c4 100%);
+    border: 2px solid var(--gold-main);
+    border-radius: var(--radius-md);
+    flex-wrap: wrap;
+    box-shadow: inset 0 0 10px rgba(184, 146, 46, 0.1);
+}
+
+.instruction-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.9em;
+    color: var(--stone-shadow);
+    font-weight: 500;
+}
+
+.instruction-item .icon {
+    font-size: 1.3em;
+}
+
+/* ==========================================
+   STATS DASHBOARD
+   ========================================== */
+.stats-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.stat-card {
+    background: linear-gradient(135deg, var(--parchment-light) 0%, var(--parchment-main) 100%);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    box-shadow: 0 2px 8px var(--card-shadow);
+    border: 1px solid var(--stone-light);
+    transition: transform var(--transition-fast);
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
+
+.stat-card.highlight {
+    background: linear-gradient(135deg, #f5e6c8 0%, #ede0b8 100%);
+    border: 2px solid var(--gold-main);
+}
+
+.stat-card.streak-card {
+    background: linear-gradient(135deg, #f5dcd0 0%, #edcec0 100%);
+    border: 1px solid #c4886a;
+}
+
+.stat-icon {
+    font-size: 2em;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--parchment-light);
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--stone-light);
+}
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-value {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--stone-shadow);
+    line-height: 1;
+    margin-bottom: var(--spacing-xs);
+}
+
+.stat-label {
+    font-size: 0.85em;
+    color: var(--stone-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   NOTIFICATIONS
+   ========================================== */
+.power-up-notification {
+    background: linear-gradient(135deg, #d4a843 0%, #f0d060 100%);
+    border: 3px solid var(--gold-main);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: var(--stone-shadow);
+    animation: slideDown 0.5s ease, pulse 2s infinite;
+    box-shadow: 0 4px 12px rgba(184, 146, 46, 0.4);
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 4px 12px rgba(184, 146, 46, 0.4);
+    }
+    50% {
+        box-shadow: 0 6px 20px rgba(184, 146, 46, 0.6);
+    }
+}
+
+.hint-box {
+    background: linear-gradient(135deg, #e8dcc8 0%, #ddd0b8 100%);
+    border: 2px solid var(--gold-main);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-lg);
+    color: var(--stone-shadow);
+    font-weight: 500;
+    animation: slideDown 0.5s ease;
+}
+
+/* ==========================================
+   CASTLE SECTION - Main Layout
+   ========================================== */
+.castle-section {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    margin-bottom: var(--spacing-xl);
+    position: relative;
+}
+
+/* Warm ambient overlay */
+.castle-section::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    background: radial-gradient(
+        ellipse at 50% 30%,
+        rgba(255, 180, 60, 0.06) 0%,
+        rgba(255, 140, 30, 0.03) 40%,
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* ==========================================
+   CASTLE TOWERS
+   ========================================== */
+.castle-tower {
+    width: 90px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+.tower-cap {
+    height: 28px;
+    background:
+        linear-gradient(180deg, var(--stone-dark) 0%, var(--stone-mid) 100%);
+    position: relative;
+    z-index: 3;
+}
+
+/* Crenellations via clip-path */
+.tower-left .tower-cap {
+    border-radius: 12px 0 0 0;
+    clip-path: polygon(
+        0% 0%, 0% 100%, 100% 100%, 100% 40%,
+        88% 40%, 88% 0%, 72% 0%, 72% 40%,
+        56% 40%, 56% 0%, 40% 0%, 40% 40%,
+        24% 40%, 24% 0%, 8% 0%, 8% 40%,
+        0% 40%, 0% 0%
+    );
+}
+
+.tower-right .tower-cap {
+    border-radius: 0 12px 0 0;
+    clip-path: polygon(
+        0% 40%, 0% 100%, 100% 100%, 100% 0%,
+        92% 0%, 92% 40%, 76% 40%, 76% 0%,
+        60% 0%, 60% 40%, 44% 40%, 44% 0%,
+        28% 0%, 28% 40%, 12% 40%, 12% 0%,
+        0% 0%, 0% 40%
+    );
+}
+
+.tower-body {
+    flex: 1;
+    background:
+        /* Horizontal mortar lines */
+        repeating-linear-gradient(
+            180deg,
+            transparent 0px, transparent 24px,
+            var(--stone-mortar) 24px, var(--stone-mortar) 26px
+        ),
+        /* Vertical mortar lines */
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px, transparent 42px,
+            var(--stone-mortar) 42px, var(--stone-mortar) 44px
+        ),
+        /* Base gradient */
+        linear-gradient(180deg, var(--stone-light) 0%, var(--stone-main) 40%, var(--stone-dark) 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    min-height: 200px;
+}
+
+.tower-left .tower-body {
+    border-radius: 16px 0 0 0;
+    box-shadow:
+        inset 8px 0 15px rgba(255, 180, 60, 0.05),
+        inset -4px 0 12px rgba(0, 0, 0, 0.25),
+        -3px 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.tower-right .tower-body {
+    border-radius: 0 16px 0 0;
+    box-shadow:
+        inset -8px 0 15px rgba(255, 180, 60, 0.05),
+        inset 4px 0 12px rgba(0, 0, 0, 0.25),
+        3px 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.tower-base {
+    height: 20px;
+    background: linear-gradient(180deg, var(--stone-dark) 0%, var(--stone-darkest) 100%);
+}
+
+.tower-left .tower-base {
+    border-radius: 0 0 0 8px;
+}
+
+.tower-right .tower-base {
+    border-radius: 0 0 8px 0;
+}
+
+/* Tower Shield Decoration */
+.tower-shield-decor {
+    position: relative;
+    width: 40px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tower-shield {
+    width: 32px;
+    height: 38px;
+    background: linear-gradient(180deg, var(--iron-highlight) 0%, var(--iron-dark) 40%, var(--iron-edge) 100%);
+    clip-path: polygon(50% 100%, 0% 25%, 0% 0%, 100% 0%, 100% 25%);
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.tower-shield::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    right: 3px;
+    bottom: 3px;
+    background: linear-gradient(180deg, var(--iron-main) 0%, var(--iron-dark) 100%);
+    clip-path: polygon(50% 100%, 0% 25%, 0% 0%, 100% 0%, 100% 25%);
+}
+
+.tower-sword {
+    position: absolute;
+    width: 3px;
+    height: 44px;
+    background: linear-gradient(180deg, #aaa 0%, #888 40%, #666 100%);
+    top: 3px;
+    z-index: 0;
+}
+
+.tower-sword::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: -4px;
+    width: 11px;
+    height: 3px;
+    background: var(--gold-dark);
+    border-radius: 1px;
+}
+
+.tower-sword-left {
+    transform: rotate(-25deg);
+    left: 4px;
+}
+
+.tower-sword-right {
+    transform: rotate(25deg);
+    right: 4px;
+}
+
+/* Tower Lantern */
+.tower-lantern {
+    position: relative;
+    width: 20px;
+    height: 28px;
+}
+
+.lantern-body {
+    width: 16px;
+    height: 20px;
+    margin: 0 auto;
+    background: linear-gradient(180deg, var(--gold-dark) 0%, #5a4020 50%, var(--gold-dark) 100%);
+    border-radius: 2px 2px 4px 4px;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.lantern-body::before {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    right: 3px;
+    bottom: 3px;
+    background: radial-gradient(circle, var(--torch-yellow) 0%, var(--torch-orange) 60%, transparent 100%);
+    border-radius: 1px;
+    animation: lanternFlicker 2s ease-in-out infinite;
+}
+
+.lantern-body::after {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 5px;
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold-main), var(--gold-dark));
+    border-radius: 2px 2px 0 0;
+}
+
+.lantern-glow {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, rgba(255, 160, 40, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+    animation: lanternFlicker 2s ease-in-out infinite;
+}
+
+@keyframes lanternFlicker {
+    0%, 100% { opacity: 0.8; }
+    25% { opacity: 1; }
+    50% { opacity: 0.7; }
+    75% { opacity: 0.95; }
+}
+
+/* ==========================================
+   CASTLE CENTER (Gate Area)
+   ========================================== */
+.castle-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+/* ==========================================
+   PEDIMENT & HERALDRY
+   ========================================== */
+.pediment {
+    position: relative;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 5;
+}
+
+.pediment-stone {
+    position: absolute;
+    bottom: 0;
+    width: 70%;
+    height: 75px;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px, transparent 38px,
+            var(--stone-mortar) 38px, var(--stone-mortar) 40px
+        ),
+        repeating-linear-gradient(
+            180deg,
+            transparent 0px, transparent 18px,
+            var(--stone-mortar) 18px, var(--stone-mortar) 20px
+        ),
+        linear-gradient(180deg, var(--stone-light) 0%, var(--stone-main) 100%);
+    clip-path: polygon(50% 0%, 5% 100%, 95% 100%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.heraldry {
+    position: relative;
+    z-index: 6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.banner-ribbon {
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.banner-left,
+.banner-right {
+    width: 30px;
+    height: 24px;
+    background: linear-gradient(180deg, var(--banner-blue) 0%, #0f2850 100%);
+    position: relative;
+}
+
+.banner-left::after,
+.banner-right::after {
+    content: '';
+    position: absolute;
+    top: 4px;
+    width: 100%;
+    height: 4px;
+    background: var(--gold-main);
+}
+
+.banner-left {
+    clip-path: polygon(0% 50%, 15% 0%, 100% 0%, 100% 100%, 15% 100%);
+}
+
+.banner-right {
+    clip-path: polygon(0% 0%, 85% 0%, 100% 50%, 85% 100%, 0% 100%);
+}
+
+.banner-center {
+    padding: 3px;
+    background: linear-gradient(180deg, var(--banner-blue) 0%, #0f2850 100%);
+    border: 2px solid var(--gold-main);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shield-emblem {
+    width: 36px;
+    height: 42px;
+    background: linear-gradient(180deg, var(--heraldry-red-light) 0%, var(--heraldry-red) 100%);
+    clip-path: polygon(50% 100%, 0% 25%, 0% 0%, 100% 0%, 100% 25%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 8px;
+}
+
+.emblem-icon {
+    font-size: 1.1em;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.5));
+    line-height: 1;
+}
+
+.crossed-swords {
+    position: absolute;
+    top: 8px;
+    width: 80px;
+    height: 50px;
+    z-index: 1;
+}
+
+.sword {
+    position: absolute;
+    width: 3px;
+    height: 52px;
+    background: linear-gradient(180deg, #c0c0c0 0%, #a0a0a0 30%, #808080 100%);
+    top: 0;
+    left: 50%;
+    border-radius: 1px;
+}
+
+.sword::before {
+    content: '';
+    position: absolute;
+    bottom: 8px;
+    left: -5px;
+    width: 13px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold-bright), var(--gold-dark));
+    border-radius: 1px;
+}
+
+.sword::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -2px;
+    width: 7px;
+    height: 8px;
+    background: linear-gradient(180deg, var(--gold-main), var(--gold-dark));
+    border-radius: 0 0 2px 2px;
+}
+
+.sword-left {
+    transform: rotate(-30deg);
+    transform-origin: bottom center;
+}
+
+.sword-right {
+    transform: rotate(30deg);
+    transform-origin: bottom center;
+}
+
+/* ==========================================
+   WALL SECTIONS
+   ========================================== */
+.wall-section {
+    background:
+        repeating-linear-gradient(
+            180deg,
+            transparent 0px, transparent 14px,
+            var(--stone-mortar) 14px, var(--stone-mortar) 16px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px, transparent 38px,
+            var(--stone-mortar) 38px, var(--stone-mortar) 40px
+        ),
+        linear-gradient(180deg, var(--stone-main) 0%, var(--stone-dark) 100%);
+    box-shadow:
+        inset 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.wall-top {
+    height: 24px;
+    position: relative;
+}
+
+.crenellation-row {
+    position: absolute;
+    top: -16px;
+    left: 0;
+    right: 0;
+    height: 16px;
+    background: linear-gradient(180deg, var(--stone-dark) 0%, var(--stone-mid) 100%);
+    clip-path: polygon(
+        0% 100%, 0% 0%,
+        8% 0%, 8% 60%, 16% 60%, 16% 0%,
+        24% 0%, 24% 60%, 32% 60%, 32% 0%,
+        40% 0%, 40% 60%, 48% 60%, 48% 0%,
+        56% 0%, 56% 60%, 64% 60%, 64% 0%,
+        72% 0%, 72% 60%, 80% 60%, 80% 0%,
+        88% 0%, 88% 60%, 96% 60%, 96% 0%,
+        100% 0%, 100% 100%
+    );
+}
+
+.wall-bottom {
+    height: 18px;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+/* ==========================================
+   CASTLE FRAME - Iron Frame
+   ========================================== */
+.castle-frame {
+    position: relative;
+    background: var(--iron-dark);
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 var(--iron-highlight),
+        inset 0 -1px 0 var(--iron-edge);
+}
+
+.frame-decoration {
+    height: 22px;
+    background: linear-gradient(180deg,
+        var(--iron-shine) 0%,
+        var(--iron-highlight) 15%,
+        var(--iron-dark) 40%,
+        var(--iron-main) 60%,
+        var(--iron-dark) 85%,
+        var(--iron-edge) 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.rivet-row {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Gold rivets on top/bottom bars */
+.rivet-row::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(circle 4px at 20px 11px, var(--gold-highlight) 0%, var(--gold-main) 2px, var(--gold-dark) 3px, transparent 4px);
+    background-size: 30px 22px;
+}
+
+/* ==========================================
+   GATE CONTAINER
+   ========================================== */
+.gate-container {
+    display: flex;
+    align-items: stretch;
+    position: relative;
+}
+
+/* ==========================================
+   RIVET COLUMNS
+   ========================================== */
+.rivet-col {
+    width: 22px;
+    background: linear-gradient(90deg,
+        var(--iron-edge) 0%,
+        var(--iron-dark) 20%,
+        var(--iron-highlight) 50%,
+        var(--iron-dark) 80%,
+        var(--iron-edge) 100%
+    );
+    position: relative;
+}
+
+.rivet-col::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        radial-gradient(circle 4px at 11px 15px, var(--gold-highlight) 0%, var(--gold-main) 2px, var(--gold-dark) 3px, transparent 4px);
+    background-size: 22px 30px;
+}
+
+/* ==========================================
+   TORCH SCONCES
+   ========================================== */
+.torch-sconce {
+    width: 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 5;
+}
+
+.sconce-arm {
+    width: 6px;
+    height: 18px;
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold-main), var(--gold-dark));
+    border-radius: 2px;
+}
+
+.sconce-bracket {
+    width: 22px;
+    height: 14px;
+    background: linear-gradient(180deg,
+        var(--gold-bright) 0%,
+        var(--gold-main) 40%,
+        var(--gold-dark) 100%);
+    border-radius: 0 0 50% 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+
+.sconce-bracket::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 6px;
+    background: var(--stone-darkest);
+    border-radius: 0 0 2px 2px;
+}
+
+.torch-flame {
+    position: relative;
+    width: 24px;
+    height: 32px;
+    margin-top: -4px;
+}
+
+.flame {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    border-radius: 50% 50% 20% 20%;
+    filter: blur(0.5px);
+}
+
+.flame-1 {
+    width: 10px;
+    height: 18px;
+    transform: translateX(-50%);
+    background: radial-gradient(ellipse at 50% 80%,
+        var(--torch-white) 0%,
+        var(--torch-yellow) 30%,
+        var(--torch-orange) 60%,
+        transparent 100%);
+    animation: flameDance1 0.6s ease-in-out infinite alternate;
+    z-index: 3;
+}
+
+.flame-2 {
+    width: 16px;
+    height: 24px;
+    transform: translateX(-50%);
+    background: radial-gradient(ellipse at 50% 80%,
+        rgba(255, 200, 60, 0.6) 0%,
+        rgba(255, 120, 20, 0.4) 50%,
+        transparent 100%);
+    animation: flameDance2 0.8s ease-in-out infinite alternate;
+    z-index: 2;
+}
+
+.flame-3 {
+    width: 22px;
+    height: 30px;
+    transform: translateX(-50%);
+    background: radial-gradient(ellipse at 50% 80%,
+        rgba(255, 160, 40, 0.3) 0%,
+        rgba(255, 80, 10, 0.15) 50%,
+        transparent 100%);
+    animation: flameDance3 1s ease-in-out infinite alternate;
+    z-index: 1;
+    filter: blur(1px);
+}
+
+@keyframes flameDance1 {
+    0% { transform: translateX(-50%) scaleX(1) scaleY(1); }
+    33% { transform: translateX(-50%) scaleX(0.85) scaleY(1.1) skewX(-2deg); }
+    66% { transform: translateX(-50%) scaleX(1.1) scaleY(0.92) skewX(2deg); }
+    100% { transform: translateX(-50%) scaleX(0.95) scaleY(1.05); }
+}
+
+@keyframes flameDance2 {
+    0% { transform: translateX(-50%) scaleX(1) scaleY(1); opacity: 0.8; }
+    50% { transform: translateX(-50%) scaleX(0.9) scaleY(1.08) skewX(3deg); opacity: 1; }
+    100% { transform: translateX(-50%) scaleX(1.05) scaleY(0.95) skewX(-2deg); opacity: 0.85; }
+}
+
+@keyframes flameDance3 {
+    0% { transform: translateX(-50%) scaleX(1) scaleY(1); opacity: 0.7; }
+    50% { transform: translateX(-50%) scaleX(1.1) scaleY(0.9); opacity: 0.9; }
+    100% { transform: translateX(-50%) scaleX(0.9) scaleY(1.1); opacity: 0.75; }
+}
+
+/* Torch warm glow */
+.torch-glow {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(
+        circle,
+        rgba(255, 160, 40, 0.12) 0%,
+        rgba(255, 120, 20, 0.06) 40%,
+        transparent 70%
+    );
+    pointer-events: none;
+    animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+    50% { opacity: 1; transform: translateX(-50%) scale(1.15); }
+}
+
+/* ==========================================
+   CASTLE GRID
+   ========================================== */
+.castle-grid {
+    display: grid;
+    /* grid-template-columns set dynamically by JS based on difficulty */
+    gap: 2px;
+    padding: 6px;
+    background:
+        linear-gradient(180deg,
+            #1a1510 0%,
+            #0d0a08 30%,
+            #080604 100%
+        );
+    flex: 1;
+    position: relative;
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.9);
+}
+
+/* Inner iron frame lines */
+.castle-grid::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    right: 3px;
+    bottom: 3px;
+    border: 1px solid rgba(90, 80, 74, 0.2);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ==========================================
+   CASTLE BLOCKS - Stone Texture
+   ========================================== */
+.castle-block {
+    aspect-ratio: 1;
+    background:
+        /* Surface variation */
+        radial-gradient(ellipse at 25% 20%,
+            rgba(255, 255, 255, 0.08) 0%, transparent 50%),
+        radial-gradient(ellipse at 75% 80%,
+            rgba(0, 0, 0, 0.1) 0%, transparent 50%),
+        /* Stone grain */
+        repeating-linear-gradient(
+            135deg,
+            transparent 0px,
+            transparent 4px,
+            rgba(0, 0, 0, 0.02) 4px,
+            rgba(0, 0, 0, 0.02) 5px
+        ),
+        /* Base stone */
+        linear-gradient(180deg,
+            var(--stone-lightest) 0%,
+            var(--stone-light) 25%,
+            var(--stone-main) 50%,
+            var(--stone-mid) 75%,
+            var(--stone-dark) 100%);
+    border: 1px solid var(--stone-mortar);
+    border-radius: 1px;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    position: relative;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.18),
+        inset 0 -1px 2px rgba(0, 0, 0, 0.2),
+        0 1px 2px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+/* Stone micro-texture overlay */
+.castle-block::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 3px,
+            rgba(0, 0, 0, 0.015) 3px,
+            rgba(0, 0, 0, 0.015) 4px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 5px,
+            rgba(0, 0, 0, 0.01) 5px,
+            rgba(0, 0, 0, 0.01) 6px
+        );
+    pointer-events: none;
+}
+
+/* Hover - warm golden glow */
+.castle-block:hover:not(.miss):not(.fallen) {
+    transform: scale(1.06);
+    box-shadow:
+        inset 0 1px 2px rgba(255, 200, 100, 0.3),
+        0 0 12px rgba(255, 160, 40, 0.5),
+        0 0 24px rgba(255, 120, 20, 0.2);
+    filter: brightness(1.15);
+    z-index: 10;
+}
+
+/* ==========================================
+   MISS STATE - Darkened/Cracked Stone
+   ========================================== */
+.castle-block.miss {
+    background:
+        /* Crack effect */
+        linear-gradient(135deg,
+            transparent 42%,
+            rgba(0, 0, 0, 0.35) 47%,
+            rgba(0, 0, 0, 0.4) 50%,
+            rgba(0, 0, 0, 0.35) 53%,
+            transparent 58%),
+        linear-gradient(45deg,
+            transparent 44%,
+            rgba(0, 0, 0, 0.2) 48%,
+            transparent 52%),
+        /* Darkened stone */
+        linear-gradient(180deg,
+            #5a4e40 0%,
+            #4a3e30 40%,
+            #3a2e20 100%);
+    border-color: #2a1e10;
+    cursor: not-allowed;
+    box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.7);
+    animation: missShake 0.4s ease;
+}
+
+@keyframes missShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-3px); }
+    75% { transform: translateX(3px); }
+}
+
+/* ==========================================
+   FALLEN STATE - Sky Visible Through Breach
+   ========================================== */
+.castle-block.fallen {
+    background:
+        /* Clouds */
+        radial-gradient(ellipse at 20% 35%, rgba(255, 255, 255, 0.5) 0%, transparent 45%),
+        radial-gradient(ellipse at 65% 25%, rgba(255, 255, 255, 0.4) 0%, transparent 40%),
+        radial-gradient(ellipse at 80% 55%, rgba(255, 255, 255, 0.3) 0%, transparent 35%),
+        radial-gradient(ellipse at 40% 60%, rgba(255, 255, 255, 0.25) 0%, transparent 30%),
+        /* Sun glow from upper area */
+        radial-gradient(circle at 60% 15%, rgba(255, 230, 150, 0.5) 0%, transparent 60%),
+        /* Sky gradient - bright blue fading to warm horizon */
+        linear-gradient(180deg,
+            #4a90c8 0%,
+            #5da0d8 20%,
+            #7ab8e8 40%,
+            #a8d4f0 60%,
+            #d4e8f0 78%,
+            #f0e4c8 92%,
+            #e8cfa0 100%);
+    border: 1px solid rgba(74, 144, 200, 0.4);
+    cursor: not-allowed;
+    animation: openGate 0.6s ease forwards;
+    box-shadow:
+        inset 0 0 12px rgba(74, 144, 200, 0.3),
+        inset 0 0 4px rgba(255, 255, 255, 0.2),
+        0 0 8px rgba(74, 144, 200, 0.15);
+}
+
+/* Light rays streaming through the breach */
+.castle-block.fallen::before {
+    background:
+        /* Diagonal light rays */
+        linear-gradient(135deg,
+            transparent 20%,
+            rgba(255, 255, 255, 0.08) 30%,
+            transparent 35%,
+            rgba(255, 255, 255, 0.05) 50%,
+            transparent 55%,
+            rgba(255, 255, 255, 0.06) 70%,
+            transparent 80%);
+    animation: shimmer 4s ease-in-out infinite;
+}
+
+/* Soft golden edge glow where stone meets sky */
+.castle-block.fallen::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 1px solid rgba(255, 230, 150, 0.3);
+    box-shadow:
+        inset 0 0 6px rgba(255, 200, 100, 0.15);
+    border-radius: 0;
+    background: none;
+    pointer-events: none;
+}
+
+@keyframes shimmer {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+}
+
+@keyframes openGate {
+    0% {
+        transform: scaleY(1) rotateX(0deg);
+        opacity: 0;
+    }
+    40% {
+        transform: scaleY(0.4) rotateX(40deg);
+        opacity: 0.5;
+    }
+    100% {
+        transform: scaleY(1) rotateX(0deg);
+        opacity: 1;
+    }
+}
+
+/* ==========================================
+   QUESTION SECTION
+   ========================================== */
+.question-section {
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.question-card {
+    background: linear-gradient(135deg, var(--parchment-light) 0%, #ffffff 50%, var(--parchment-light) 100%);
+    border: 2px solid var(--stone-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    box-shadow: 0 4px 12px var(--card-shadow);
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--parchment-dark);
+}
+
+.question-number {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: var(--stone-shadow);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.question-category {
+    font-size: 0.85em;
+    color: var(--gold-dark);
+    background: linear-gradient(135deg, #f5e6c8, #ede0b8);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    border: 1px solid var(--gold-main);
+}
+
+.question-text {
+    font-size: 1.25em;
+    color: var(--stone-shadow);
+    margin-bottom: var(--spacing-xl);
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.answers-grid {
+    display: grid;
+    gap: var(--spacing-md);
+}
+
+.answer-btn {
+    background: linear-gradient(135deg, #fff 0%, var(--parchment-light) 100%);
+    border: 2px solid var(--stone-light);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: left;
+    font-size: 1em;
+    font-weight: 500;
+    color: var(--stone-shadow);
+    position: relative;
+    overflow: hidden;
+    font-family: inherit;
+}
+
+.answer-btn::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--gold-main);
+    transform: scaleY(0);
+    transition: transform var(--transition-fast);
+}
+
+.answer-btn:hover:not(:disabled) {
+    border-color: var(--gold-main);
+    background: linear-gradient(90deg, #f5e6c8 0%, #fff 100%);
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(184, 146, 46, 0.2);
+}
+
+.answer-btn:hover:not(:disabled)::before {
+    transform: scaleY(1);
+}
+
+.answer-btn.correct {
+    background: linear-gradient(135deg, var(--success-green) 0%, #229954 100%);
+    color: white;
+    border-color: #1e8449;
+    animation: correctPulse 0.5s ease;
+}
+
+.answer-btn.incorrect {
+    background: linear-gradient(135deg, var(--error-red) 0%, #a93226 100%);
+    color: white;
+    border-color: #922b21;
+    animation: incorrectShake 0.5s ease;
+}
+
+@keyframes correctPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+@keyframes incorrectShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.feedback {
+    margin-top: var(--spacing-lg);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    animation: slideDown 0.3s ease;
+}
+
+.feedback.correct {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border: 2px solid #28a745;
+}
+
+.feedback.incorrect {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border: 2px solid #dc3545;
+}
+
+/* ==========================================
+   VICTORY MODAL
+   ========================================== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.88);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+/* .hidden utility class handles hiding the modal */
+
+.modal-content {
+    background: linear-gradient(180deg, var(--parchment-light) 0%, var(--parchment-main) 100%);
+    padding: 40px;
+    border-radius: var(--radius-xl);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    animation: popIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.5),
+        0 0 0 3px var(--gold-main),
+        0 0 40px rgba(184, 146, 46, 0.15);
+    border: 2px solid var(--stone-mid);
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.victory-header {
+    margin-bottom: var(--spacing-xl);
+}
+
+.victory-icon {
+    font-size: 5em;
+    margin-bottom: var(--spacing-md);
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.victory-content h2 {
+    color: var(--gold-dark);
+    font-size: 2.5em;
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.victory-subtitle {
+    color: var(--stone-dark);
+    font-size: 1.1em;
+    font-style: italic;
+}
+
+.victory-stats {
+    display: grid;
+    gap: var(--spacing-md);
+    margin: var(--spacing-xl) 0;
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(245, 234, 208, 0.8));
+    border-radius: var(--radius-md);
+    border: 1px solid var(--stone-light);
+}
+
+.victory-stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md);
+    background: white;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--parchment-dark);
+}
+
+.victory-stat-label {
+    font-weight: 600;
+    color: var(--stone-dark);
+}
+
+.victory-stat-value {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--stone-shadow);
+}
+
+.victory-stat-points {
+    background: linear-gradient(135deg, #fff5e0 0%, #f5ead0 100%);
+    border: 2px solid var(--gold-main);
+}
+
+.victory-stat-points .victory-stat-value {
+    color: var(--gold-dark);
+    font-size: 1.8em;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--stone-shadow) 0%, var(--stone-darkest) 100%);
+    color: var(--parchment-light);
+    border: 2px solid var(--gold-main);
+    padding: var(--spacing-md) var(--spacing-xl);
+    font-size: 1.1em;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    font-family: inherit;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    background: linear-gradient(135deg, var(--stone-darkest) 0%, #3a2e20 100%);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--stone-shadow);
+    border: 2px solid var(--stone-mid);
+    padding: var(--spacing-md) var(--spacing-xl);
+    font-size: 1em;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    font-family: inherit;
+}
+
+.btn-secondary:hover {
+    border-color: var(--gold-main);
+    background: rgba(184, 146, 46, 0.08);
+    transform: translateY(-1px);
+}
+
+.victory-buttons {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ==========================================
+   UTILITY
+   ========================================== */
+.hidden {
+    display: none !important;
+}
+
+/* ==========================================
+   HOME SCREEN
+   ========================================== */
+#home-screen {
+    animation: fadeIn 0.4s ease;
+}
+
+.home-intro {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.home-description {
+    font-size: 1.1em;
+    color: var(--stone-dark);
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.topic-heading {
+    text-align: center;
+    font-size: 1.6em;
+    color: var(--stone-shadow);
+    margin-bottom: var(--spacing-lg);
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.3);
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   POINTS TOTAL DISPLAY
+   ========================================== */
+.points-total-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    background: linear-gradient(135deg, #fff5e0 0%, #f5ead0 50%, #fff5e0 100%);
+    border: 2px solid var(--gold-main);
+    border-radius: var(--radius-lg);
+    box-shadow:
+        0 2px 12px rgba(184, 146, 46, 0.15),
+        inset 0 0 20px rgba(184, 146, 46, 0.05);
+}
+
+.points-icon {
+    font-size: 1.5em;
+}
+
+.points-label {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--stone-shadow);
+    letter-spacing: 0.3px;
+}
+
+.points-value {
+    font-size: 1.8em;
+    font-weight: 800;
+    color: var(--gold-dark);
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.5);
+    min-width: 40px;
+    text-align: center;
+}
+
+/* ==========================================
+   DIFFICULTY SELECTOR
+   ========================================== */
+.difficulty-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.difficulty-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: var(--spacing-md) var(--spacing-sm);
+    background: linear-gradient(135deg, #fff 0%, var(--parchment-light) 100%);
+    border: 2px solid var(--stone-light);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    font-family: inherit;
+    position: relative;
+}
+
+.difficulty-card:hover {
+    border-color: var(--gold-main);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(184, 146, 46, 0.2);
+}
+
+.difficulty-card.active {
+    border-color: var(--gold-bright);
+    background: linear-gradient(135deg, #fff5e0 0%, #f5ead0 100%);
+    box-shadow:
+        0 0 0 2px var(--gold-main),
+        0 4px 16px rgba(212, 168, 67, 0.3);
+    transform: translateY(-2px);
+}
+
+.difficulty-card.active::after {
+    content: '✓';
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 22px;
+    height: 22px;
+    background: var(--gold-bright);
+    color: var(--stone-shadow);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7em;
+    font-weight: bold;
+    border: 2px solid white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-icon {
+    font-size: 1.6em;
+    line-height: 1;
+}
+
+.difficulty-name {
+    font-size: 0.95em;
+    font-weight: 700;
+    color: var(--stone-shadow);
+}
+
+.difficulty-detail {
+    font-size: 0.75em;
+    color: var(--stone-dark);
+    font-weight: 500;
+}
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+}
+
+.topic-card {
+    background: linear-gradient(135deg, #fff 0%, var(--parchment-light) 100%);
+    border: 2px solid var(--stone-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    position: relative;
+    overflow: hidden;
+}
+
+.topic-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background: var(--gold-main);
+    transform: scaleY(0);
+    transition: transform var(--transition-normal);
+    transform-origin: center;
+}
+
+.topic-card:hover {
+    border-color: var(--gold-main);
+    transform: translateY(-3px);
+    box-shadow:
+        0 6px 20px rgba(184, 146, 46, 0.2),
+        0 0 0 1px rgba(184, 146, 46, 0.1);
+}
+
+.topic-card:hover::before {
+    transform: scaleY(1);
+}
+
+.topic-card:active {
+    transform: translateY(-1px);
+}
+
+/* Random card spans full width */
+.topic-card-random {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #f5ead0 0%, #ede0c4 50%, #f5ead0 100%);
+    border: 2px dashed var(--gold-main);
+    justify-content: center;
+}
+
+.topic-card-random::before {
+    display: none;
+}
+
+.topic-card-random:hover {
+    border-style: solid;
+    background: linear-gradient(135deg, #fff5e0 0%, #f5ead0 100%);
+}
+
+.topic-icon {
+    font-size: 2.4em;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--parchment-light);
+    border-radius: 50%;
+    border: 2px solid var(--stone-light);
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.topic-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.topic-name {
+    font-size: 1.15em;
+    font-weight: 700;
+    color: var(--stone-shadow);
+    margin-bottom: 4px;
+}
+
+.topic-desc {
+    font-size: 0.85em;
+    color: var(--stone-dark);
+    line-height: 1.4;
+}
+
+.topic-count {
+    font-size: 0.75em;
+    color: var(--gold-dark);
+    background: linear-gradient(135deg, #f5e6c8, #ede0b8);
+    padding: 3px 10px;
+    border-radius: 12px;
+    border: 1px solid var(--gold-main);
+    white-space: nowrap;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   TOPIC BAR (in-game)
+   ========================================== */
+.topic-bar {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--parchment-dark);
+}
+
+.back-btn {
+    background: transparent;
+    border: 1px solid var(--stone-light);
+    color: var(--stone-dark);
+    padding: 6px 14px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9em;
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.back-btn:hover {
+    border-color: var(--gold-main);
+    color: var(--stone-shadow);
+    background: rgba(184, 146, 46, 0.06);
+}
+
+.current-topic-label {
+    font-size: 1.1em;
+    font-weight: 700;
+    color: var(--stone-shadow);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+@media (max-width: 768px) {
+    .game-container {
+        padding: var(--spacing-lg);
+    }
+
+    .title-container h1 {
+        font-size: 2em;
+    }
+
+    .instructions-banner {
+        flex-direction: column;
+    }
+
+    .difficulty-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topic-card-random {
+        grid-column: 1;
+    }
+
+    .stats-dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .castle-tower {
+        width: 50px;
+    }
+
+    .tower-shield-decor {
+        transform: scale(0.7);
+    }
+
+    .tower-lantern {
+        transform: scale(0.8);
+    }
+
+    .pediment {
+        height: 70px;
+    }
+
+    .pediment-stone {
+        height: 60px;
+    }
+
+    .torch-sconce {
+        width: 30px;
+    }
+
+    .torch-flame {
+        transform: scale(0.7);
+    }
+
+    .rivet-col {
+        width: 16px;
+    }
+
+    .frame-decoration {
+        height: 18px;
+    }
+
+    .castle-grid {
+        gap: 1px;
+        padding: 4px;
+    }
+
+    .question-text {
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .castle-tower {
+        display: none;
+    }
+
+    .pediment {
+        height: 60px;
+    }
+
+    .pediment-stone {
+        width: 80%;
+    }
+
+    .torch-sconce {
+        width: 24px;
+    }
+
+    .torch-flame {
+        transform: scale(0.6);
+    }
+
+    .rivet-col {
+        width: 12px;
+    }
+
+    .stat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .castle-grid {
+        gap: 1px;
+        padding: 3px;
+    }
+
+    .wall-section {
+        display: none;
+    }
+}
