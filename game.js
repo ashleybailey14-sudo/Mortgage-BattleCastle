@@ -300,19 +300,27 @@ function loadQuestion() {
     } while (gameState.usedQuestions.includes(questionIndex));
 
     gameState.usedQuestions.push(questionIndex);
-    gameState.currentQuestion = pool[questionIndex];
+    const originalQuestion = pool[questionIndex];
     gameState.questionNumber++;
+
+    // Create shuffled version of the question with answer randomization
+    const shuffledAnswers = shuffleAnswers(originalQuestion.answers, originalQuestion.correct);
+    gameState.currentQuestion = {
+        ...originalQuestion,
+        shuffledAnswers: shuffledAnswers.answers,
+        shuffledCorrect: shuffledAnswers.correctIndex
+    };
 
     // Update UI
     document.getElementById('question-number').textContent = `Question #${gameState.questionNumber}`;
     document.getElementById('question-category').textContent = gameState.currentQuestion.category;
     document.getElementById('question-text').textContent = gameState.currentQuestion.question;
 
-    // Create answer buttons
+    // Create answer buttons with shuffled answers
     const answersContainer = document.getElementById('answers');
     answersContainer.innerHTML = '';
 
-    gameState.currentQuestion.answers.forEach((answer, index) => {
+    gameState.currentQuestion.shuffledAnswers.forEach((answer, index) => {
         const btn = document.createElement('button');
         btn.className = 'answer-btn';
         btn.textContent = answer;
@@ -326,13 +334,38 @@ function loadQuestion() {
 }
 
 // ==========================================
+// SHUFFLE ANSWERS HELPER
+// ==========================================
+function shuffleAnswers(answers, correctIndex) {
+    // Create array of indices
+    const indices = answers.map((_, i) => i);
+
+    // Fisher-Yates shuffle algorithm
+    for (let i = indices.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [indices[i], indices[j]] = [indices[j], indices[i]];
+    }
+
+    // Map answers to new positions
+    const shuffledAnswers = indices.map(i => answers[i]);
+
+    // Find new position of correct answer
+    const newCorrectIndex = indices.indexOf(correctIndex);
+
+    return {
+        answers: shuffledAnswers,
+        correctIndex: newCorrectIndex
+    };
+}
+
+// ==========================================
 // ANSWER HANDLER
 // ==========================================
 function handleAnswer(selectedIndex, btn) {
     const buttons = document.querySelectorAll('.answer-btn');
     buttons.forEach(b => b.disabled = true);
 
-    const correct = selectedIndex === gameState.currentQuestion.correct;
+    const correct = selectedIndex === gameState.currentQuestion.shuffledCorrect;
     const feedback = document.getElementById('feedback');
 
     if (correct) {
@@ -362,11 +395,11 @@ function handleAnswer(selectedIndex, btn) {
     } else {
         // Incorrect answer
         btn.classList.add('incorrect');
-        buttons[gameState.currentQuestion.correct].classList.add('correct');
+        buttons[gameState.currentQuestion.shuffledCorrect].classList.add('correct');
         feedback.className = 'feedback incorrect';
         feedback.innerHTML = `
             <strong>✗ Incorrect.</strong> The correct answer is:
-            <strong>${gameState.currentQuestion.answers[gameState.currentQuestion.correct]}</strong>
+            <strong>${gameState.currentQuestion.shuffledAnswers[gameState.currentQuestion.shuffledCorrect]}</strong>
         `;
 
         gameState.currentStreak = 0;
