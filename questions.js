@@ -4,42 +4,42 @@
 
 const questions = [
     // ==========================================
-    // MARKETING (40 questions)
+    // MARKETING 
     // ==========================================
     {
         topic: "marketing",
         question: "What is the primary purpose of a CTA (Call to Action) in marketing materials?",
         answers: ["Provide legal disclaimers", "Prompt the audience to take a specific action", "Display the company logo", "List product features"],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "Which metric measures the percentage of leads that become customers?",
         answers: ["Click-through rate", "Bounce rate", "Conversion rate", "Impression rate"],
         correct: 2,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What does 'SEO' stand for in digital marketing?",
         answers: ["Sales Engagement Optimization", "Search Engine Optimization", "Social Email Outreach", "Systematic Engagement Operation"],
         correct: 1,
-        category: "Digital Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "Which marketing approach focuses on creating valuable content to attract customers?",
         answers: ["Cold calling", "Inbound marketing", "Direct mail", "Telemarketing"],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What is the ideal time to follow up with a new lead?",
         answers: ["Within 1 week", "Within 5 minutes", "Within 24 hours", "Within 1 month"],
         correct: 1,
-        category: "Lead Management"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -51,21 +51,21 @@ const questions = [
             "A print advertising campaign"
         ],
         correct: 1,
-        category: "Digital Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "Which social media platform is most effective for B2B mortgage industry networking?",
         answers: ["TikTok", "Snapchat", "LinkedIn", "Pinterest"],
         correct: 2,
-        category: "Social Media"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What does 'ROI' measure in a marketing campaign?",
         answers: ["Reach of Impressions", "Return on Investment", "Rate of Interaction", "Range of Influence"],
         correct: 1,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -77,21 +77,21 @@ const questions = [
             "Send emails at 7 AM"
         ],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What does 'CRM' stand for?",
         answers: ["Client Revenue Management", "Customer Relationship Management", "Credit Risk Monitoring", "Call Response Metrics"],
         correct: 1,
-        category: "Technology"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "Which email subject line typically generates the highest open rates?",
         answers: ["Generic company updates", "Personalized with recipient's name", "All caps with exclamation marks", "Very long detailed descriptions"],
         correct: 1,
-        category: "Email Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -103,14 +103,14 @@ const questions = [
             "Testing ads on two different platforms"
         ],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What is the best day to send marketing emails for highest engagement?",
         answers: ["Monday", "Tuesday or Wednesday", "Friday", "Sunday"],
         correct: 1,
-        category: "Email Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -118,25 +118,25 @@ const questions = [
         answers: [
             "Buying leads from vendors",
             "Building relationships with prospects over time",
-            "Ignoring cold leads",
-            "Only contacting hot leads"
+            "Ignoring cold leads and only contacting hot leads",
+            "Switching from emails to phone calls"
         ],
         correct: 1,
-        category: "Lead Management"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What does 'CTR' measure?",
         answers: ["Customer Total Revenue", "Click-Through Rate", "Cost To Reach", "Client Trust Rating"],
         correct: 1,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "Which type of content typically generates the most engagement on social media?",
         answers: ["Text-only posts", "Video content", "Long articles", "Company announcements"],
         correct: 1,
-        category: "Social Media"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -148,14 +148,14 @@ const questions = [
             "Updating old marketing materials"
         ],
         correct: 1,
-        category: "Digital Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What percentage of consumers read online reviews before making a decision?",
         answers: ["About 25%", "About 50%", "About 75%", "Over 90%"],
         correct: 3,
-        category: "Consumer Behavior"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -167,14 +167,14 @@ const questions = [
             "Your about us page"
         ],
         correct: 1,
-        category: "Digital Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "What does 'PPC' stand for in digital advertising?",
         answers: ["Pre-Paid Campaign", "Pay-Per-Click", "Promotional Product Cost", "Public Perception Campaign"],
         correct: 1,
-        category: "Digital Marketing"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -186,14 +186,14 @@ const questions = [
             "Increasing ad spend"
         ],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
     {
         topic: "marketing",
         question: "Which metric indicates how many people saw your content?",
         answers: ["Engagement", "Impressions", "Conversions", "Clicks"],
         correct: 1,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
     {
         topic: "marketing",
@@ -205,15 +205,25 @@ const questions = [
             "Your website traffic"
         ],
         correct: 1,
-        category: "Branding"
+        category: "Marketing"
     },
+
+    {
+        topic: "marketing",
+        question: "Which CRM tool helps you stay 'Top of Mind' without manual effort?",
+        answers: ["Excel Spreadsheets", "Automated 'Set and Forget' campaigns", "Post-it note program on your computer", "A personal assistant"],
+        correct: 1,
+        category: "Marketing"
+    },
+
     {
         topic: "marketing",
         question: "What is the ideal length for a marketing email subject line?",
         answers: ["5-10 characters", "20-50 characters", "100+ characters", "Doesn't matter"],
         correct: 1,
-        category: "Email Marketing"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
         question: "What does 'organic reach' mean on social media?",
@@ -224,8 +234,9 @@ const questions = [
             "Total follower count"
         ],
         correct: 1,
-        category: "Social Media"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
         question: "What is a 'buyer persona'?",
@@ -236,8 +247,9 @@ const questions = [
             "A type of marketing software"
         ],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
         question: "What is 'engagement rate'?",
@@ -248,20 +260,17 @@ const questions = [
             "Your email open rate"
         ],
         correct: 1,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
-        question: "What is the purpose of a marketing funnel?",
-        answers: [
-            "To track expenses",
-            "To visualize the customer journey from awareness to purchase",
-            "To organize your marketing team",
-            "To schedule social posts"
-        ],
+        question: "Which feature in Surefire helps track if a past client is shopping for a new mortgage?",
+        answers: ["The 'Magic' Button", "Mortgage Inquiry Alerts (Credit Monitoring)", "The Weather App", "Manual Google searches"],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
         question: "What does 'viral marketing' mean?",
@@ -272,27 +281,25 @@ const questions = [
             "Aggressive sales tactics"
         ],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
-        question: "What is 'influencer marketing'?",
-        answers: [
-            "Marketing to executives",
-            "Partnering with individuals who have large followings to promote products",
-            "Traditional celebrity endorsements only",
-            "Internal employee advocacy"
-        ],
+        question: "What is a 'Single Property Site' used for in mortgage marketing?",
+        answers: ["To show your personal home", "An open house flyer to co-market a listing with a Realtor", "Used to send an appraisal to a borrower", "To store internal employee photos"],
         correct: 1,
-        category: "Social Media"
+        category: "marketing"
     },
+
     {
         topic: "marketing",
         question: "What is the average email open rate in the mortgage industry?",
         answers: ["5-10%", "15-25%", "40-50%", "60-70%"],
         correct: 1,
-        category: "Email Marketing"
+        category: "marketing"
     },
+
     {
         topic: "marketing",
         question: "What does 'bounce rate' measure on a website?",
@@ -303,20 +310,17 @@ const questions = [
             "Mobile responsiveness"
         ],
         correct: 1,
-        category: "Website Metrics"
+        category: "marketing"
     },
+
     {
         topic: "marketing",
-        question: "What is 'call tracking' used for?",
-        answers: [
-            "Recording all phone conversations",
-            "Measuring which marketing campaigns generate phone calls",
-            "Managing employee schedules",
-            "Improving phone quality"
-        ],
+        question: "In Surefire, what is an 'orphan contact'?",
+        answers: ["A lead with no email address", "A contact reassigned from a loan officer no longer here", "A deleted record", "A contact with no phone number"],
         correct: 1,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
         question: "What is the best practice for mobile-responsive emails?",
@@ -327,20 +331,34 @@ const questions = [
             "Use complex layouts"
         ],
         correct: 1,
-        category: "Email Marketing"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
-        question: "What does 'TOFU, MOFU, BOFU' refer to in marketing?",
-        answers: [
-            "Types of social media posts",
-            "Top, Middle, Bottom of the sales funnel",
-            "Marketing software tiers",
-            "Email campaign types"
-        ],
+        question: "Why is 'Deployment' of a workflow different than just sending an email?",
+        answers: ["It costs more money", "It schedules a series of strategic touches over a set duration", "It only works on desktops", "There is no difference"],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
+
+    {
+        topic: "marketing",
+        question: "In your CRM, what is the 'Golden Rule' of database cleanup?",
+        answers: ["Delete everyone you haven't talked to in a month", "Consistency - do small updates daily", "Only keep leads with a 700+ credit score", "The CRM cleans itself automatically"],
+        correct: 1,
+        category: "Marketing"
+    },
+
+
+    {
+        topic: "marketing",
+        question: "What is the primary benefit of 'Workflows' in Surefire?",
+        answers: ["To increase manual data entry", "To automate repetitive tasks and follow-ups", "To calculate interest rates", "To store physical documents"],
+        correct: 1,
+        category: "Marketing"
+    },
+
     {
         topic: "marketing",
         question: "What is 'marketing automation'?",
@@ -351,8 +369,9 @@ const questions = [
             "Self-posting social media"
         ],
         correct: 1,
-        category: "Technology"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
         question: "What is a 'value proposition'?",
@@ -363,38 +382,39 @@ const questions = [
             "A discount offer"
         ],
         correct: 1,
-        category: "Marketing Strategy"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
-        question: "What is 'local SEO'?",
-        answers: [
-            "SEO for small businesses only",
-            "Optimizing your online presence for local search results",
-            "Marketing to neighbors",
-            "Regional advertising campaigns"
-        ],
+        question: "What is 'database cleanup' in the context of mortgage marketing?",
+        answers: ["Deleting all contacts over 1 year old", "Removing duplicates and updating invalid contact info", "Wiping the hard drive", "Organizing your desk"],
         correct: 1,
-        category: "Digital Marketing"
+        category: "Marketing"
     },
+
     {
         topic: "marketing",
-        question: "What is the purpose of Google My Business for mortgage professionals?",
-        answers: [
-            "To sell products online",
-            "To appear in local search results and Google Maps",
-            "To run paid ads",
-            "To host your website"
-        ],
+        question: "When should you 'remove' a contact from a workflow in Surefire?",
+        answers: ["Every Friday", "When the specific marketing goal is met or the lead opts out", "Only after the loan closes", "Never"],
         correct: 1,
-        category: "Local Marketing"
+        category: "Marketing"
     },
+
+    {
+        topic: "marketing",
+        question: "When a lead is 're-assigned' from an orphan pool, what should be the first action?",
+        answers: ["Wait for them to call you", "Initiate a 'Welcome' workflow or immediate personal reach-out", "Send them a gift basket", "Check their social media only"],
+        correct: 1,
+        category: "Marketing"
+    },
+
     {
         topic: "marketing",
         question: "What does 'CPL' stand for in marketing?",
         answers: ["Cost Per Lead", "Clicks Per Link", "Customer Payment Level", "Campaign Performance Log"],
         correct: 0,
-        category: "Marketing Metrics"
+        category: "Marketing"
     },
 
     // ==========================================
@@ -405,40 +425,40 @@ const questions = [
         question: "What is the maximum loan-to-value (LTV) ratio for a conventional loan?",
         answers: ["80%", "85%", "95%", "97%"],
         correct: 2,
-        category: "Loan Basics"
+        category: "Product"
     },
     {
         topic: "product",
-        question: "What is the typical adjustment period for a 5/1 ARM?",
+        question: "What is the typical adjustment period for a 5/6 ARM?",
         answers: [
-            "5 years fixed, then adjusts annually",
-            "5 years fixed, then adjusts monthly",
+            "5 years fixed, then adjusts every 6 months",
+            "5 years fixed, then adjusts every 6 years",
             "Adjusts every 5 years",
-            "1 year fixed, then adjusts every 5 years"
+            "6 months fixed, then adjusts every 5 years"
         ],
         correct: 0,
-        category: "Adjustable Rates"
+        category: "Product"
     },
     {
         topic: "product",
         question: "What type of loan allows for 100% financing with no down payment for eligible borrowers?",
         answers: ["Conventional", "FHA", "VA Loan", "Jumbo"],
         correct: 2,
-        category: "Loan Types"
+        category: "Product"
     },
     {
         topic: "product",
         question: "What is the minimum down payment for an FHA loan?",
         answers: ["0%", "3%", "3.5%", "5%"],
         correct: 2,
-        category: "FHA Loans"
+        category: "Product"
     },
     {
         topic: "product",
         question: "What does PMI protect?",
         answers: ["The borrower", "The lender", "The property", "The title company"],
         correct: 1,
-        category: "Insurance"
+        category: "Product"
     },
     {
         topic: "product",
@@ -450,7 +470,7 @@ const questions = [
             "Principal, Income, Title, Insurance"
         ],
         correct: 0,
-        category: "Terminology"
+        category: "Product"
     },
     {
         topic: "product",
@@ -462,14 +482,14 @@ const questions = [
             "Adjusted Property Rate"
         ],
         correct: 0,
-        category: "Rates & Pricing"
+        category: "Product"
     },
     {
         topic: "product",
         question: "How many months of reserves are typically required for investment properties?",
         answers: ["2 months", "4 months", "6 months", "12 months"],
         correct: 2,
-        category: "Investment Property"
+        category: "Product"
     },
     {
         topic: "product",
@@ -481,22 +501,16 @@ const questions = [
             "A loan with a very high interest rate"
         ],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
     {
         topic: "product",
         question: "What does LTV stand for?",
         answers: ["Loan-to-Value", "Long-Term Value", "Lender Total Value", "Liability Transfer Value"],
         correct: 0,
-        category: "Terminology"
+        category: "Product"
     },
-    {
-        topic: "product",
-        question: "What is the conforming loan limit for 2025 in most areas?",
-        answers: ["$548,250", "$647,200", "$766,550", "$822,375"],
-        correct: 2,
-        category: "Loan Limits"
-    },
+   
     {
         topic: "product",
         question: "What is a rate and term refinance?",
@@ -507,7 +521,7 @@ const questions = [
             "Refinancing an investment property"
         ],
         correct: 1,
-        category: "Refinancing"
+        category: "Product"
     },
     {
         topic: "product",
@@ -519,7 +533,7 @@ const questions = [
             "Converting to an adjustable rate"
         ],
         correct: 1,
-        category: "Refinancing"
+        category: "Product"
     },
     {
         topic: "product",
@@ -531,7 +545,7 @@ const questions = [
             "Urban Suburban Development Association"
         ],
         correct: 2,
-        category: "Loan Types"
+        category: "Product"
     },
     {
         topic: "product",
@@ -543,7 +557,7 @@ const questions = [
             "Faster closing times"
         ],
         correct: 1,
-        category: "FHA Loans"
+        category: "Product"
     },
     {
         topic: "product",
@@ -555,8 +569,17 @@ const questions = [
             "A loan for investors only"
         ],
         correct: 0,
-        category: "Loan Types"
+        category: "Product"
     },
+
+       {
+        topic: "product",
+        question: "Which of the following is a primary requirement for a USDA Rural Development loan?",
+        answers: ["Property must be in a major city", "Property must be in a designated rural area", "Borrower must be a farmer", "Must have a 20% down payment"],
+        correct: 1,
+        category: "Product"
+    },
+
     {
         topic: "product",
         question: "What does the term 'points' refer to in mortgage lending?",
@@ -567,14 +590,14 @@ const questions = [
             "Loan officer commission"
         ],
         correct: 1,
-        category: "Rates & Pricing"
+        category: "Product"
     },
     {
         topic: "product",
         question: "How much is one mortgage point as a percentage of the loan amount?",
         answers: ["0.5%", "1%", "2%", "5%"],
         correct: 1,
-        category: "Rates & Pricing"
+        category: "Product"
     },
     {
         topic: "product",
@@ -586,7 +609,7 @@ const questions = [
             "Making two payments per month"
         ],
         correct: 1,
-        category: "Payment Options"
+        category: "Product"
     },
     {
         topic: "product",
@@ -598,7 +621,7 @@ const questions = [
             "Avoid PMI"
         ],
         correct: 1,
-        category: "Payment Options"
+        category: "Product"
     },
     {
         topic: "product",
@@ -610,7 +633,7 @@ const questions = [
             "A loan that inflates with time"
         ],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
     {
         topic: "product",
@@ -622,7 +645,7 @@ const questions = [
             "Refinancing a loan"
         ],
         correct: 0,
-        category: "Terminology"
+        category: "Product"
     },
     {
         topic: "product",
@@ -634,14 +657,14 @@ const questions = [
             "A loan with negative amortization"
         ],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
     {
         topic: "product",
         question: "What is the minimum age to qualify for a reverse mortgage?",
         answers: ["55", "60", "62", "65"],
         correct: 2,
-        category: "Reverse Mortgages"
+        category: "Product"
     },
     {
         topic: "product",
@@ -653,8 +676,9 @@ const questions = [
             "Converting to a conventional loan"
         ],
         correct: 0,
-        category: "Refinancing"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is the VA funding fee?",
@@ -665,8 +689,17 @@ const questions = [
             "A fee for closing documents"
         ],
         correct: 1,
-        category: "VA Loans"
+        category: "Product"
     },
+
+    {
+        topic: "product",
+        question: "Which borrower is exempt from the VA Funding Fee?",
+        answers: ["First-time users", "Veterans with a 10% or greater service-connected disability", "Active duty members", "National Guard members"],
+        correct: 1,
+        category: "Product"
+    },
+
     {
         topic: "product",
         question: "Can veterans use their VA loan benefits more than once?",
@@ -677,8 +710,9 @@ const questions = [
             "Only for refinancing"
         ],
         correct: 1,
-        category: "VA Loans"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is the main difference between fixed-rate and adjustable-rate mortgages?",
@@ -689,8 +723,17 @@ const questions = [
             "Closing costs"
         ],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
+
+    {
+        topic: "product",
+        question: "What is the 'Upfront Mortgage Insurance Premium' (UFMIP) for most FHA loans?",
+        answers: ["0.50%", "1.75%", "2.25%", "3.00%"],
+        correct: 1,
+        category: "Product"
+    },
+
     {
         topic: "product",
         question: "What does 'escrow waiver' mean?",
@@ -701,8 +744,9 @@ const questions = [
             "Waiving the appraisal"
         ],
         correct: 1,
-        category: "Escrow"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is lender-paid mortgage insurance (LPMI)?",
@@ -713,15 +757,17 @@ const questions = [
             "No insurance required"
         ],
         correct: 1,
-        category: "Insurance"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "At what LTV can PMI typically be removed on a conventional loan?",
         answers: ["90%", "85%", "80%", "75%"],
         correct: 2,
-        category: "Insurance"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is a piggyback loan?",
@@ -732,15 +778,17 @@ const questions = [
             "Co-borrowing with a family member"
         ],
         correct: 0,
-        category: "Loan Types"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is the most common piggyback loan structure?",
         answers: ["90-10", "80-10-10", "70-20-10", "80-20"],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is a rate lock float down?",
@@ -751,8 +799,9 @@ const questions = [
             "Canceling your application"
         ],
         correct: 1,
-        category: "Rates & Pricing"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is the difference between APR and interest rate?",
@@ -763,8 +812,17 @@ const questions = [
             "Interest rate includes fees, APR doesn't"
         ],
         correct: 1,
-        category: "Rates & Pricing"
+        category: "Product"
     },
+
+    {
+        topic: "product",
+        question: "What is an 'Energy Efficient Mortgage' (EEM)?",
+        answers: ["A loan for a house with solar panels only", "A loan that allows borrowers to finance energy-saving improvements into the mortgage", "A mortgage signed completely electronically", "A loan for electric car owners"],
+        correct: 1,
+        category: "Product"
+    },
+
     {
         topic: "product",
         question: "What is assumable mortgage?",
@@ -775,15 +833,17 @@ const questions = [
             "An estimated mortgage payment"
         ],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "Which loan types are typically assumable?",
-        answers: ["Conventional only", "FHA and VA", "Jumbo loans", "All loan types"],
+        answers: ["Conventional loans", "FHA loans", "Jumbo loans", "All loan types"],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is a no-closing-cost refinance?",
@@ -794,8 +854,34 @@ const questions = [
             "Only for government loans"
         ],
         correct: 1,
-        category: "Refinancing"
+        category: "Product"
     },
+
+    {
+        topic: "product",
+        question: "What is the 'Grant' version of Down Payment Assistance?",
+        answers: ["Funds that must be repaid monthly", "Funds that do not have to be repaid (usually with conditions)", "A loan from a family member", "A discount from the appraiser"],
+        correct: 1,
+        category: "Product"
+    },
+
+    {
+        topic: "product",
+        question: "In a VA loan, what is the 'Residual Income' requirement?",
+        answers: ["The amount of money left over after all debts and living expenses are paid", "The borrower's gross monthly pay", "Income from a second job only", "The borrower's tax refund"],
+        correct: 0,
+        category: "Product"
+    },
+
+
+    {
+        topic: "product",
+        question: "What is 'Down Payment Assistance' (DPA)?",
+        answers: ["A loan you don't have to pay back ever", "Programs (grants or second liens) that help buyers cover initial costs", "A discount from the seller", "Lowering the purchase price"],
+        correct: 1,
+        category: "Product"
+    },
+
     {
         topic: "product",
         question: "What is the purpose of an impound/escrow account?",
@@ -806,8 +892,9 @@ const questions = [
             "To hold the down payment"
         ],
         correct: 1,
-        category: "Escrow"
+        category: "Product"
     },
+
     {
         topic: "product",
         question: "What is a construction-to-permanent loan?",
@@ -818,8 +905,26 @@ const questions = [
             "A short-term bridge loan"
         ],
         correct: 1,
-        category: "Loan Types"
+        category: "Product"
     },
+
+    {
+        topic: "product",
+        question: "What is a 'Silent Second' in the context of DPA?",
+        answers: ["A loan with no interest and deferred payments until the home is sold", "A mortgage you don't tell the primary lender about", "A secret buyer", "An unrecorded lien"],
+        correct: 0,
+        category: "Product"
+    },
+
+    {
+        topic: "product",
+        question: "Which of the following is an 'Accessory Dwelling Unit' (ADU)?",
+        answers: ["A detached garage", "A secondary house or apartment on the same lot as a primary residence", "A fancy patio", "A home office"],
+        correct: 1,
+        category: "Product"
+    },
+
+
 
     // ==========================================
     // THE BANK (40 questions)
@@ -829,42 +934,130 @@ const questions = [
         question: "Which document verifies a borrower's income?",
         answers: ["Credit report", "W-2 forms", "Property appraisal", "Title insurance"],
         correct: 1,
-        category: "Documentation"
+        category: "Rules"
     },
+
+    {
+        topic: "bank",
+        question: "What is 'Non-Occupant Co-Borrower'?",
+        answers: ["A tenant", "Someone who signs for the loan but does not live in the property", "A roommate", "The seller"],
+        correct: 1,
+        category: "Rules"
+    },
+
+     {
+        topic: "bank",
+        question: "What is 'Manual Underwriting'?",
+        answers: ["Using a calculator instead of a computer", "A human underwriter reviewing a file that doesn't pass the AUS", "Writing the loan terms by hand", "Checking credit by calling creditors"],
+        correct: 1,
+        category: "Rules"
+    },
+
+    {
+        topic: "bank",
+        question: "What is a 'Haircut' in warehouse lending?",
+        answers: ["A discount for bank employees", "The difference between the loan amount and the collateral's value", "When a lender goes out of business", "A reduction in interest rates"],
+        correct: 1,
+        category: "Rules"
+    },
+
+    {
+        topic: "bank",
+        question: "What is 'Warehouse Lending'?",
+        answers: ["Lending money to build warehouses", "Short-term funding used by non-bank lenders to fund loans before selling them", "A place where banks store physical cash", "Lending for storage unit businesses"],
+        correct: 1,
+        category: "Rules"
+    },
+
+
+    {
+        topic: "bank",
+        question: "What is 'Net Interest Margin'?",
+        answers: ["The total amount of cash in the vault", "The difference between interest earned on loans and interest paid to depositors", "The bank's total tax liability", "The amount a loan officer is paid per loan"],
+        correct: 1,
+        category: "Rules"
+    },
+
+    {
+        topic: "bank",
+        question: "What is a 'Verbal VOE'?",
+        answers: ["A promise to get a job", "A final check of employment status right before closing", "Talking about your job during the application", "An interview with the loan officer"],
+        correct: 1,
+        category: "Rules"
+    },
+
+
+    {
+        topic: "bank",
+        question: "How do banks primarily make money from 'Servicing' a loan?",
+        answers: ["By charging late fees only", "Collecting a small percentage of the interest for managing the escrow and payments", "Selling the borrower's data", "Charging for monthly statements"],
+        correct: 1,
+        category: "Rules"
+    },
+
+    {
+        topic: "bank",
+        question: "What does 'NINA' stand for in historical lending?",
+        answers: ["No Income, No Assets", "National Insurance Network Association", "New Investment Net Agreement", "Non-Interest Normalized Account"],
+        correct: 0,
+        category: "Rules"
+    },
+
+
+    {
+        topic: "bank",
+        question: "What is 'Asset Depletion' in underwriting?",
+        answers: ["Running out of money", "A method of calculating income based on the total value of a borrower's liquid assets", "Losing value in a stock market crash", "Selling a car for down payment"],
+        correct: 1,
+        category: "Rules"
+    },
+
+    {
+        topic: "bank",
+        question: "What does the 'Ability to Repay' (ATR) rule require lenders to do?",
+        answers: ["Check if the borrower has a job", "Make a reasonable, good-faith determination that the borrower can afford the loan", "Ensure the borrower has a savings account", "Guarantee the home value won't drop"],
+        correct: 1,
+        category: "Rules"
+    },
+
     {
         topic: "bank",
         question: "What does DTI stand for in mortgage lending?",
         answers: ["Direct Tax Income", "Debt-to-Income", "Due Time Interest", "Down Transaction Investment"],
         correct: 1,
-        category: "Terminology"
+        category: "Rules"
     },
+
     {
         topic: "bank",
-        question: "What is the minimum credit score typically required for an FHA loan?",
+        question: "What is the minimum Columbia Bank credit score typically required for an FHA loan?",
         answers: ["500", "580", "620", "680"],
-        correct: 1,
-        category: "FHA Loans"
+        correct: 2,
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "Which form is used to disclose loan costs to borrowers?",
         answers: ["Form 1003", "Loan Estimate", "HUD-1", "Rate Sheet"],
         correct: 1,
-        category: "Compliance"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is the maximum debt-to-income ratio typically allowed for conventional loans?",
         answers: ["36%", "43%", "45%", "50%"],
         correct: 1,
-        category: "Underwriting"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "How long must tax returns typically be provided for self-employed borrowers?",
         answers: ["1 year", "2 years", "3 years", "5 years"],
         correct: 1,
-        category: "Documentation"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -876,21 +1069,21 @@ const questions = [
             "Managing closing costs"
         ],
         correct: 1,
-        category: "Escrow"
+        category: "Rules"
     },
     {
         topic: "bank",
         question: "Which government agency backs FHA loans?",
         answers: ["Federal Reserve", "HUD", "Fannie Mae", "Freddie Mac"],
         correct: 1,
-        category: "Compliance"
+        category: "Rules"
     },
     {
         topic: "bank",
         question: "What is the Uniform Residential Loan Application also known as?",
         answers: ["Form 1003", "Form 1040", "HUD-1", "Closing Disclosure"],
         correct: 0,
-        category: "Documentation"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -902,7 +1095,7 @@ const questions = [
             "Asset Utilization Standard"
         ],
         correct: 0,
-        category: "Underwriting"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -914,15 +1107,17 @@ const questions = [
             "Credit bureaus"
         ],
         correct: 1,
-        category: "Secondary Market"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "How many days before closing must the Closing Disclosure be provided?",
         answers: ["1 business day", "3 business days", "5 business days", "7 business days"],
         correct: 1,
-        category: "Compliance"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is the purpose of a title search?",
@@ -933,8 +1128,17 @@ const questions = [
             "To verify income"
         ],
         correct: 1,
-        category: "Title & Closing"
+        category: "Rules"
     },
+
+    {
+        topic: "bank",
+        question: "What is the purpose of the 'Chain of Title'?",
+        answers: ["To link the lender to the borrower", "The historical sequence of all owners of a property", "A list of all previous loan officers", "The neighborhood crime report"],
+        correct: 1,
+        category: "Rules"
+    },
+
     {
         topic: "bank",
         question: "What does TRID stand for?",
@@ -945,8 +1149,9 @@ const questions = [
             "Transaction Review and Investigation Data"
         ],
         correct: 1,
-        category: "Compliance"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What are the three major credit bureaus?",
@@ -957,8 +1162,9 @@ const questions = [
             "FICO, Vantage, Beacon"
         ],
         correct: 0,
-        category: "Credit"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is a Loan Estimate (LE)?",
@@ -969,8 +1175,9 @@ const questions = [
             "An employment verification"
         ],
         correct: 1,
-        category: "Compliance"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What does VOE stand for?",
@@ -981,8 +1188,9 @@ const questions = [
             "Voluntary Escrow Election"
         ],
         correct: 0,
-        category: "Documentation"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is a gift letter?",
@@ -993,14 +1201,14 @@ const questions = [
             "A welcome letter from the lender"
         ],
         correct: 1,
-        category: "Documentation"
+        category: "Rules"
     },
     {
         topic: "bank",
         question: "How many months of bank statements are typically required?",
         answers: ["1 month", "2 months", "3 months", "6 months"],
         correct: 1,
-        category: "Documentation"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1012,7 +1220,7 @@ const questions = [
             "The rate lock expired"
         ],
         correct: 1,
-        category: "Processing"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1024,7 +1232,7 @@ const questions = [
             "Legal Property Assessment"
         ],
         correct: 1,
-        category: "Underwriting"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1036,7 +1244,7 @@ const questions = [
             "Debt Utilization"
         ],
         correct: 1,
-        category: "Underwriting"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1048,8 +1256,9 @@ const questions = [
             "Loan officer experience"
         ],
         correct: 1,
-        category: "Underwriting"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is a pre-approval vs. pre-qualification?",
@@ -1060,8 +1269,9 @@ const questions = [
             "Pre-approval doesn't require credit check"
         ],
         correct: 1,
-        category: "Loan Process"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is earnest money?",
@@ -1072,8 +1282,9 @@ const questions = [
             "The appraisal fee"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What does LOX stand for in underwriting conditions?",
@@ -1084,8 +1295,9 @@ const questions = [
             "Legal Ownership eXamination"
         ],
         correct: 0,
-        category: "Underwriting"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is a subordination agreement?",
@@ -1096,8 +1308,9 @@ const questions = [
             "A credit dispute form"
         ],
         correct: 0,
-        category: "Legal Documents"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What does 'reserves' mean in lending?",
@@ -1108,8 +1321,9 @@ const questions = [
             "Escrow account balance"
         ],
         correct: 1,
-        category: "Underwriting"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is a rapid rescore?",
@@ -1120,8 +1334,9 @@ const questions = [
             "Same-day appraisal"
         ],
         correct: 1,
-        category: "Credit"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is the purpose of title insurance?",
@@ -1132,8 +1347,9 @@ const questions = [
             "To cover closing costs"
         ],
         correct: 1,
-        category: "Title & Closing"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is an appraisal contingency?",
@@ -1144,8 +1360,9 @@ const questions = [
             "Second appraisal requirement"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What does 'conditions prior to docs' mean?",
@@ -1156,8 +1373,9 @@ const questions = [
             "Rate lock requirements"
         ],
         correct: 1,
-        category: "Processing"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is a wet vs. dry closing?",
@@ -1168,8 +1386,9 @@ const questions = [
             "Attorney present vs. not present"
         ],
         correct: 1,
-        category: "Title & Closing"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is the difference between front-end and back-end DTI?",
@@ -1180,8 +1399,9 @@ const questions = [
             "Conventional vs. FHA calculation"
         ],
         correct: 1,
-        category: "Underwriting"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What does 'good funds' mean at closing?",
@@ -1192,8 +1412,9 @@ const questions = [
             "Cash payment"
         ],
         correct: 1,
-        category: "Title & Closing"
+        category: "Rules"
     },
+
     {
         topic: "bank",
         question: "What is the purpose of a quit claim deed?",
@@ -1204,19 +1425,29 @@ const questions = [
             "To close escrow"
         ],
         correct: 1,
-        category: "Legal Documents"
+        category: "Rules"
     },
+
     {
         topic: "bank",
-        question: "What is an HOA and why does it matter in lending?",
+        question: "What are 'Yield Spread Premiums' (historically)?",
+        answers: ["The cost of bank lunch", "Compensation paid to a broker for originating a loan at a higher interest rate", "A type of insurance", "The interest on a savings account"],
+        correct: 1,
+        category: "Rules"
+    },
+
+
+    {
+        topic: "bank",
+        question: "What is an HOA?",
         answers: [
-            "Home Owner Association - affects DTI and property eligibility",
+            "Home Owner Association",
             "Housing Oversight Agency",
             "Home Office Appraisal",
             "High Occupancy Area"
         ],
         correct: 0,
-        category: "Property Requirements"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1228,7 +1459,7 @@ const questions = [
             "Soft credit pull"
         ],
         correct: 1,
-        category: "Credit"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1240,7 +1471,7 @@ const questions = [
             "Property tax verification"
         ],
         correct: 1,
-        category: "Documentation"
+        category: "Rules"
     },
     {
         topic: "bank",
@@ -1252,26 +1483,38 @@ const questions = [
             "State-specific requirements"
         ],
         correct: 1,
-        category: "Processing"
+        category: "Rules"
     },
 
+       {
+        topic: "bank",
+        question: "What happens to the price of existing Mortgage-Backed Securities (MBS) when market interest rates rise?",
+        answers: ["Prices go up", "Prices go down", "Prices stay the same", "MBS are canceled"],
+        correct: 1,
+        category: "Rules"
+    },
+
+
+
     // ==========================================
-    // CURRENT EVENTS (40 questions)
+    // CURRENT EVENTS 
     // ==========================================
     {
         topic: "events",
         question: "What impact do rising interest rates typically have on home buying demand?",
         answers: ["Increases demand", "Decreases demand", "No impact", "Only affects commercial real estate"],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "Which federal body sets the benchmark interest rate that influences mortgage rates?",
         answers: ["The Treasury Department", "The Federal Reserve", "The FDIC", "The SEC"],
         correct: 1,
-        category: "Interest Rates"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is a 'rate lock' and why is it important in a volatile market?",
@@ -1282,29 +1525,34 @@ const questions = [
             "It prevents the property from being sold to someone else"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
+ 
     {
         topic: "events",
         question: "How many days does a standard rate lock last?",
         answers: ["15 days", "30 days", "45 days", "60 days"],
         correct: 2,
-        category: "Rates & Pricing"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is a FICO score range?",
         answers: ["0-850", "300-850", "350-800", "100-1000"],
         correct: 1,
-        category: "Credit"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "How long does a foreclosure typically remain on a credit report?",
         answers: ["3 years", "5 years", "7 years", "10 years"],
         correct: 2,
-        category: "Credit"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is the purpose of a home appraisal?",
@@ -1315,8 +1563,9 @@ const questions = [
             "Calculate property taxes"
         ],
         correct: 1,
-        category: "Appraisal"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What does 'housing inventory' refer to in real estate markets?",
@@ -1327,8 +1576,9 @@ const questions = [
             "The building materials in a home"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What does a 'seller's market' mean?",
@@ -1339,8 +1589,9 @@ const questions = [
             "New construction is booming"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What does a 'buyer's market' mean?",
@@ -1351,8 +1602,9 @@ const questions = [
             "Cash offers only"
         ],
         correct: 0,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is forbearance?",
@@ -1363,8 +1615,9 @@ const questions = [
             "Property insurance"
         ],
         correct: 1,
-        category: "Loss Mitigation"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is a short sale?",
@@ -1375,8 +1628,9 @@ const questions = [
             "Cash-only sale"
         ],
         correct: 1,
-        category: "Loss Mitigation"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is the 10-year Treasury yield's relationship to mortgage rates?",
@@ -1387,8 +1641,9 @@ const questions = [
             "Only affects jumbo loans"
         ],
         correct: 1,
-        category: "Interest Rates"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What does MBS stand for?",
@@ -1399,7 +1654,7 @@ const questions = [
             "Multiple Borrower Scenario"
         ],
         correct: 1,
-        category: "Secondary Market"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1411,7 +1666,7 @@ const questions = [
             "Only affects government loans"
         ],
         correct: 1,
-        category: "Interest Rates"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1423,7 +1678,7 @@ const questions = [
             "Only affects luxury homes"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1435,7 +1690,7 @@ const questions = [
             "Average loan processing time"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1447,7 +1702,7 @@ const questions = [
             "Foreclosure auction buying"
         ],
         correct: 1,
-        category: "Investment"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1459,7 +1714,7 @@ const questions = [
             "Extending the closing date"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1471,7 +1726,7 @@ const questions = [
             "Listing just posted"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1483,7 +1738,7 @@ const questions = [
             "Builder's construction guarantee"
         ],
         correct: 1,
-        category: "Homeownership"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1495,19 +1750,19 @@ const questions = [
             "Property tax cap"
         ],
         correct: 1,
-        category: "Investment"
+        category: "Current Topics"
     },
     {
         topic: "events",
         question: "What does 'turnkey property' mean?",
         answers: [
-            "Property with a key included",
+            "Property with at least two door keys included",
             "Move-in ready property requiring no work",
             "Rental property with tenants",
             "New construction only"
         ],
         correct: 1,
-        category: "Real Estate"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1519,7 +1774,7 @@ const questions = [
             "Stock trade"
         ],
         correct: 1,
-        category: "Investment"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1531,7 +1786,7 @@ const questions = [
             "No inspections allowed"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1543,7 +1798,7 @@ const questions = [
             "Lender comparison tool"
         ],
         correct: 1,
-        category: "Real Estate"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1555,20 +1810,9 @@ const questions = [
             "Price reduced"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     },
-    {
-        topic: "events",
-        question: "What is a dual agency?",
-        answers: [
-            "Two lenders on one loan",
-            "One agent representing both buyer and seller",
-            "Two appraisals required",
-            "Government and private insurance"
-        ],
-        correct: 1,
-        category: "Real Estate"
-    },
+   
     {
         topic: "events",
         question: "What is curb appeal?",
@@ -1579,8 +1823,17 @@ const questions = [
             "Distance to curb"
         ],
         correct: 1,
-        category: "Real Estate"
+        category: "Current Topics"
     },
+
+    {
+        topic: "events",
+        question: "Which of these fast-food giants is actually one of the world's largest real estate companies?",
+        answers: ["Subway", "McDonald's", "Taco Bell", "Starbucks"],
+        correct: 1,
+        category: "Trivia"
+    },
+
     {
         topic: "events",
         question: "What does 'underwater' or 'upside down' mean for a mortgage?",
@@ -1591,20 +1844,22 @@ const questions = [
             "Basement apartment"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is a deed in lieu of foreclosure?",
         answers: [
             "Court order",
             "Voluntarily transferring property to lender to avoid foreclosure",
-            "Refinancing option",
+            "a rate/term refinance",
             "Title insurance claim"
         ],
         correct: 1,
-        category: "Loss Mitigation"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is equity in real estate?",
@@ -1615,8 +1870,9 @@ const questions = [
             "Fair housing compliance"
         ],
         correct: 1,
-        category: "Homeownership"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is appreciation in real estate?",
@@ -1627,8 +1883,9 @@ const questions = [
             "Appraisal process"
         ],
         correct: 1,
-        category: "Market Trends"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is depreciation for investment property?",
@@ -1639,8 +1896,9 @@ const questions = [
             "Maintenance costs"
         ],
         correct: 1,
-        category: "Investment"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What does REO stand for?",
@@ -1651,7 +1909,7 @@ const questions = [
             "Residential Escrow Obligation"
         ],
         correct: 1,
-        category: "Foreclosures"
+        category: "Current Topics"
     },
     {
         topic: "events",
@@ -1663,20 +1921,32 @@ const questions = [
             "Mandatory repairs"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     },
+     {
+        topic: "events",
+        question: "What is the name of the world's largest residential palace?",
+        answers: ["The White House", "Buckingham Palace", "Istana Nurul Iman", "Versailles"],
+        correct: 2,
+        category: "Trivia"
+    },
+
     {
         topic: "events",
-        question: "What is gazumping (in markets where it occurs)?",
-        answers: [
-            "Property flipping",
-            "Seller accepting a higher offer after already accepting one",
-            "Buyer backing out",
-            "Appraisal coming in high"
-        ],
+        question: "In Scotland, what does painting your front door RED traditionally signify?",
+        answers: ["A new baby was born", "The mortgage is fully paid off", "The house is for sale", "It is a holiday"],
         correct: 1,
-        category: "Purchase Process"
+        category: "Trivia"
     },
+
+    {
+        topic: "bank",
+        question: "The word 'Mortgage' comes from an Old French term meaning what?",
+        answers: ["Home Bond", "Death Pledge", "Life Debt", "Money Hold"],
+        correct: 1,
+        category: "Trivia"
+    },
+
     {
         topic: "events",
         question: "What does 'cash to close' mean?",
@@ -1687,8 +1957,9 @@ const questions = [
             "Cash reserves required"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is the primary purpose of a home staging?",
@@ -1699,8 +1970,9 @@ const questions = [
             "Event hosting"
         ],
         correct: 1,
-        category: "Real Estate"
+        category: "Current Topics"
     },
+
     {
         topic: "events",
         question: "What is a seller concession?",
@@ -1711,7 +1983,7 @@ const questions = [
             "Extended closing date"
         ],
         correct: 1,
-        category: "Purchase Process"
+        category: "Current Topics"
     }
 ];
 
